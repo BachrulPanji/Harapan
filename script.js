@@ -3,7 +3,7 @@ lucide.createIcons();
 /* ===== LAGU LATAR (langsung di-embed di code) ===== */
 // Ganti URL di bawah dengan link MP3 pilihanmu
 // Contoh: lagu instrumental piano yang lembut
-const SONG_URL = "./Penjaga Hati - Nadhif Basalamah (Lirik).mp3";
+const SONG_URL = "./Instrumen Sedih, Musik Renungan Malam Bikin Nangis, Backsound.mp3";
 
 let audioEl = null;
 
